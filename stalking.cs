@@ -13,7 +13,7 @@ namespace TgTracker
         // твои креды
         private const int ApiId = 2040;
         private const string ApiHash = "b18441a1ff607e10a989891a5462e627";
-        private const string PhoneNumber = "+79964247258"; // Твой номер
+        private const string PhoneNumber = ""; // Твой номер c +
 
         // цель — @username без собачки
         private const string TargetUsername = "";
